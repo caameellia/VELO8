@@ -81,7 +81,7 @@ class User extends ActiveRecord implements IdentityInterface
             return true;
         }
 
-        // Учебный вход по хешу: разрешен только локально в режиме dev.
+        // Учебный вход по хешу: разрешен только локально в режиме dev
         if (YII_ENV_DEV
             && in_array(Yii::$app->request->userIP, ['127.0.0.1', '::1'], true)
             && password_get_info($hash)['algoName'] !== 'unknown') {
