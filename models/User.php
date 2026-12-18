@@ -90,7 +90,7 @@ class User extends ActiveRecord implements IdentityInterface
 
         return false;
     }
-
+    // Функция досейва
     public function beforeSave($insert)
     {
         if (!parent::beforeSave($insert)) {
